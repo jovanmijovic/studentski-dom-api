@@ -1,0 +1,22 @@
+{
+  "sobe": [
+    {"id":1,"broj":"101","sprat":1,"kapacitet":3,"brojKreveta":3,"brojStolova":1,"brojOrmara":1,"kupatilo":"U sobi"},
+    {"id":2,"broj":"102","sprat":1,"kapacitet":3,"brojKreveta":3,"brojStolova":1,"brojOrmara":1,"kupatilo":"U sobi"},
+    {"id":3,"broj":"103","sprat":1,"kapacitet":2,"brojKreveta":2,"brojStolova":1,"brojOrmara":1,"kupatilo":"Zajedničko"},
+    {"id":4,"broj":"201","sprat":2,"kapacitet":3,"brojKreveta":3,"brojStolova":1,"brojOrmara":1,"kupatilo":"U sobi"},
+    {"id":5,"broj":"202","sprat":2,"kapacitet":2,"brojKreveta":2,"brojStolova":1,"brojOrmara":1,"kupatilo":"Zajedničko"}
+  ],
+  "studenti": [
+    {"id":1,"imePrezime":"Marko Marković","brojIndeksa":"2023/0123","fakultet":"FTN","sobaId":1,"brojSobe":"101"},
+    {"id":2,"imePrezime":"Ana Anić","brojIndeksa":"2022/0456","fakultet":"PMF","sobaId":1,"brojSobe":"101"},
+    {"id":3,"imePrezime":"Jovan Jović","brojIndeksa":"2021/0789","fakultet":"FON","sobaId":2,"brojSobe":"102"},
+    {"id":4,"imePrezime":"Petar Petrović","brojIndeksa":"2023/0321","fakultet":"ETF","sobaId":4,"brojSobe":"201"},
+    {"id":5,"imePrezime":"Milica Milić","brojIndeksa":"2022/0654","fakultet":"FTN"},
+    {"id":6,"imePrezime":"Nikola Nikolić","brojIndeksa":"2024/0111","fakultet":"PMF"}
+  ],
+  "kvarovi": [
+    {"id":1,"sobaId":1,"brojSobe":"101","opis":"Curi slavina u kupatilu","datumPrijave":"29.03.2023","status":"Otvoren"},
+    {"id":2,"sobaId":2,"brojSobe":"102","opis":"Pregoreo osigurač","datumPrijave":"02.04.2023","status":"Otvoren"},
+    {"id":3,"sobaId":4,"brojSobe":"201","opis":"Polomljena brava na ormaru","datumPrijave":"10.03.2023","status":"Rešen"}
+  ]
+}
