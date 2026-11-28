@@ -1,22 +1,1256 @@
 {
   "sobe": [
-    {"id":1,"broj":"101","sprat":1,"kapacitet":3,"brojKreveta":3,"brojStolova":1,"brojOrmara":1,"kupatilo":"U sobi"},
-    {"id":2,"broj":"102","sprat":1,"kapacitet":3,"brojKreveta":3,"brojStolova":1,"brojOrmara":1,"kupatilo":"U sobi"},
-    {"id":3,"broj":"103","sprat":1,"kapacitet":2,"brojKreveta":2,"brojStolova":1,"brojOrmara":1,"kupatilo":"Zajedničko"},
-    {"id":4,"broj":"201","sprat":2,"kapacitet":3,"brojKreveta":3,"brojStolova":1,"brojOrmara":1,"kupatilo":"U sobi"},
-    {"id":5,"broj":"202","sprat":2,"kapacitet":2,"brojKreveta":2,"brojStolova":1,"brojOrmara":1,"kupatilo":"Zajedničko"}
+    {
+      "id": 1,
+      "broj": "1",
+      "sprat": 1,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 2,
+      "broj": "2",
+      "sprat": 1,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 3,
+      "broj": "3",
+      "sprat": 1,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 4,
+      "broj": "4",
+      "sprat": 1,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 5,
+      "broj": "5",
+      "sprat": 1,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 6,
+      "broj": "6",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 7,
+      "broj": "7",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 8,
+      "broj": "8",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 9,
+      "broj": "9",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 10,
+      "broj": "10",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 11,
+      "broj": "11",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 12,
+      "broj": "12",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 13,
+      "broj": "13",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 14,
+      "broj": "14",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 15,
+      "broj": "15",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 16,
+      "broj": "16",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 17,
+      "broj": "17",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 18,
+      "broj": "18",
+      "sprat": 1,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 19,
+      "broj": "19",
+      "sprat": 1,
+      "kapacitet": 1,
+      "brojKreveta": 1,
+      "brojStolova": 1,
+      "brojOrmara": 1,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 20,
+      "broj": "20",
+      "sprat": 1,
+      "kapacitet": 1,
+      "brojKreveta": 1,
+      "brojStolova": 1,
+      "brojOrmara": 1,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 21,
+      "broj": "21",
+      "sprat": 1,
+      "kapacitet": 1,
+      "brojKreveta": 1,
+      "brojStolova": 1,
+      "brojOrmara": 1,
+      "kupatilo": "Zajedničko"
+    },
+    {
+      "id": 22,
+      "broj": "22",
+      "sprat": 1,
+      "kapacitet": 1,
+      "brojKreveta": 1,
+      "brojStolova": 1,
+      "brojOrmara": 1,
+      "kupatilo": "Zajedničko"
+    },
+    {
+      "id": 23,
+      "broj": "23",
+      "sprat": 2,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 24,
+      "broj": "24",
+      "sprat": 2,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 25,
+      "broj": "25",
+      "sprat": 2,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 26,
+      "broj": "26",
+      "sprat": 2,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 27,
+      "broj": "27",
+      "sprat": 2,
+      "kapacitet": 3,
+      "brojKreveta": 3,
+      "brojStolova": 2,
+      "brojOrmara": 3,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 28,
+      "broj": "28",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 29,
+      "broj": "29",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 30,
+      "broj": "30",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 31,
+      "broj": "31",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 32,
+      "broj": "32",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 33,
+      "broj": "33",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 34,
+      "broj": "34",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 35,
+      "broj": "35",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 36,
+      "broj": "36",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 37,
+      "broj": "37",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 38,
+      "broj": "38",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 39,
+      "broj": "39",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 40,
+      "broj": "40",
+      "sprat": 2,
+      "kapacitet": 2,
+      "brojKreveta": 2,
+      "brojStolova": 2,
+      "brojOrmara": 2,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 41,
+      "broj": "41",
+      "sprat": 2,
+      "kapacitet": 1,
+      "brojKreveta": 1,
+      "brojStolova": 1,
+      "brojOrmara": 1,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 42,
+      "broj": "42",
+      "sprat": 2,
+      "kapacitet": 1,
+      "brojKreveta": 1,
+      "brojStolova": 1,
+      "brojOrmara": 1,
+      "kupatilo": "U sobi"
+    },
+    {
+      "id": 43,
+      "broj": "43",
+      "sprat": 2,
+      "kapacitet": 1,
+      "brojKreveta": 1,
+      "brojStolova": 1,
+      "brojOrmara": 1,
+      "kupatilo": "Zajedničko"
+    },
+    {
+      "id": 44,
+      "broj": "44",
+      "sprat": 2,
+      "kapacitet": 1,
+      "brojKreveta": 1,
+      "brojStolova": 1,
+      "brojOrmara": 1,
+      "kupatilo": "Zajedničko"
+    }
   ],
   "studenti": [
-    {"id":1,"imePrezime":"Marko Marković","brojIndeksa":"2023/0123","fakultet":"FTN","sobaId":1,"brojSobe":"101"},
-    {"id":2,"imePrezime":"Ana Anić","brojIndeksa":"2022/0456","fakultet":"PMF","sobaId":1,"brojSobe":"101"},
-    {"id":3,"imePrezime":"Jovan Jović","brojIndeksa":"2021/0789","fakultet":"FON","sobaId":2,"brojSobe":"102"},
-    {"id":4,"imePrezime":"Petar Petrović","brojIndeksa":"2023/0321","fakultet":"ETF","sobaId":4,"brojSobe":"201"},
-    {"id":5,"imePrezime":"Milica Milić","brojIndeksa":"2022/0654","fakultet":"FTN"},
-    {"id":6,"imePrezime":"Nikola Nikolić","brojIndeksa":"2024/0111","fakultet":"PMF"}
+    {
+      "id": 1,
+      "imePrezime": "Marko Marković",
+      "brojIndeksa": "2023/0123",
+      "fakultet": "FTN",
+      "sobaId": 1,
+      "brojSobe": "1"
+    },
+    {
+      "id": 2,
+      "imePrezime": "Jovan Jović",
+      "brojIndeksa": "2021/0789",
+      "fakultet": "FTN",
+      "sobaId": 1,
+      "brojSobe": "1"
+    },
+    {
+      "id": 3,
+      "imePrezime": "Petar Petrović",
+      "brojIndeksa": "2023/0321",
+      "fakultet": "Agronomski",
+      "sobaId": 1,
+      "brojSobe": "1"
+    },
+    {
+      "id": 4,
+      "imePrezime": "Nikola Nikolić",
+      "brojIndeksa": "2024/0111",
+      "fakultet": "FTN",
+      "sobaId": 2,
+      "brojSobe": "2"
+    },
+    {
+      "id": 5,
+      "imePrezime": "Vladimir Đorđević",
+      "brojIndeksa": "2021/0760",
+      "fakultet": "FTN",
+      "sobaId": 2,
+      "brojSobe": "2"
+    },
+    {
+      "id": 6,
+      "imePrezime": "Mihajlo Kovačević",
+      "brojIndeksa": "2022/0755",
+      "fakultet": "FTN",
+      "sobaId": 2,
+      "brojSobe": "2"
+    },
+    {
+      "id": 7,
+      "imePrezime": "Bojan Tomić",
+      "brojIndeksa": "2021/0605",
+      "fakultet": "FTN",
+      "sobaId": 3,
+      "brojSobe": "3"
+    },
+    {
+      "id": 8,
+      "imePrezime": "Petar Anić",
+      "brojIndeksa": "2021/0224",
+      "fakultet": "FTN",
+      "sobaId": 3,
+      "brojSobe": "3"
+    },
+    {
+      "id": 9,
+      "imePrezime": "Sava Cvetković",
+      "brojIndeksa": "2021/0575",
+      "fakultet": "Agronomski",
+      "sobaId": 3,
+      "brojSobe": "3"
+    },
+    {
+      "id": 10,
+      "imePrezime": "Ivan Tomić",
+      "brojIndeksa": "2024/0226",
+      "fakultet": "FTN",
+      "sobaId": 4,
+      "brojSobe": "4"
+    },
+    {
+      "id": 11,
+      "imePrezime": "Goran Mladenović",
+      "brojIndeksa": "2021/0778",
+      "fakultet": "FTN",
+      "sobaId": 4,
+      "brojSobe": "4"
+    },
+    {
+      "id": 12,
+      "imePrezime": "Milan Filipović",
+      "brojIndeksa": "2023/0285",
+      "fakultet": "FTN",
+      "sobaId": 4,
+      "brojSobe": "4"
+    },
+    {
+      "id": 13,
+      "imePrezime": "Matija Knežević",
+      "brojIndeksa": "2021/0095",
+      "fakultet": "FTN",
+      "sobaId": 5,
+      "brojSobe": "5"
+    },
+    {
+      "id": 14,
+      "imePrezime": "Aleksandar Gajić",
+      "brojIndeksa": "2023/0619",
+      "fakultet": "FTN",
+      "sobaId": 5,
+      "brojSobe": "5"
+    },
+    {
+      "id": 15,
+      "imePrezime": "Petar Lazarević",
+      "brojIndeksa": "2025/0128",
+      "fakultet": "FTN",
+      "sobaId": 5,
+      "brojSobe": "5"
+    },
+    {
+      "id": 16,
+      "imePrezime": "Stefan Marinković",
+      "brojIndeksa": "2023/0850",
+      "fakultet": "FTN",
+      "sobaId": 6,
+      "brojSobe": "6"
+    },
+    {
+      "id": 17,
+      "imePrezime": "Dejan Popović",
+      "brojIndeksa": "2021/0047",
+      "fakultet": "Agronomski",
+      "sobaId": 6,
+      "brojSobe": "6"
+    },
+    {
+      "id": 18,
+      "imePrezime": "Miroslav Lukić",
+      "brojIndeksa": "2021/0876",
+      "fakultet": "FTN",
+      "sobaId": 7,
+      "brojSobe": "7"
+    },
+    {
+      "id": 19,
+      "imePrezime": "Aleksandar Radovanović",
+      "brojIndeksa": "2023/0465",
+      "fakultet": "Agronomski",
+      "sobaId": 7,
+      "brojSobe": "7"
+    },
+    {
+      "id": 20,
+      "imePrezime": "Uroš Babić",
+      "brojIndeksa": "2023/0215",
+      "fakultet": "Agronomski",
+      "sobaId": 8,
+      "brojSobe": "8"
+    },
+    {
+      "id": 21,
+      "imePrezime": "Milan Milić",
+      "brojIndeksa": "2025/0651",
+      "fakultet": "FTN",
+      "sobaId": 8,
+      "brojSobe": "8"
+    },
+    {
+      "id": 22,
+      "imePrezime": "Mateja Vasić",
+      "brojIndeksa": "2022/0474",
+      "fakultet": "FTN",
+      "sobaId": 9,
+      "brojSobe": "9"
+    },
+    {
+      "id": 23,
+      "imePrezime": "Ognjen Marinković",
+      "brojIndeksa": "2022/0702",
+      "fakultet": "Agronomski",
+      "sobaId": 9,
+      "brojSobe": "9"
+    },
+    {
+      "id": 24,
+      "imePrezime": "Miroslav Petrović",
+      "brojIndeksa": "2022/0842",
+      "fakultet": "Agronomski",
+      "sobaId": 10,
+      "brojSobe": "10"
+    },
+    {
+      "id": 25,
+      "imePrezime": "Viktor Janković",
+      "brojIndeksa": "2023/0068",
+      "fakultet": "Agronomski",
+      "sobaId": 10,
+      "brojSobe": "10"
+    },
+    {
+      "id": 26,
+      "imePrezime": "Dejan Savić",
+      "brojIndeksa": "2022/0672",
+      "fakultet": "FTN",
+      "sobaId": 11,
+      "brojSobe": "11"
+    },
+    {
+      "id": 27,
+      "imePrezime": "Dimitrije Lazarević",
+      "brojIndeksa": "2022/0272",
+      "fakultet": "FTN",
+      "sobaId": 11,
+      "brojSobe": "11"
+    },
+    {
+      "id": 28,
+      "imePrezime": "Mihajlo Marinković",
+      "brojIndeksa": "2025/0270",
+      "fakultet": "Agronomski",
+      "sobaId": 12,
+      "brojSobe": "12"
+    },
+    {
+      "id": 29,
+      "imePrezime": "Goran Janković",
+      "brojIndeksa": "2023/0225",
+      "fakultet": "FTN",
+      "sobaId": 12,
+      "brojSobe": "12"
+    },
+    {
+      "id": 30,
+      "imePrezime": "Sava Kostić",
+      "brojIndeksa": "2021/0774",
+      "fakultet": "FTN",
+      "sobaId": 13,
+      "brojSobe": "13"
+    },
+    {
+      "id": 31,
+      "imePrezime": "Nemanja Pavlović",
+      "brojIndeksa": "2022/0812",
+      "fakultet": "Agronomski",
+      "sobaId": 13,
+      "brojSobe": "13"
+    },
+    {
+      "id": 32,
+      "imePrezime": "Dragan Milić",
+      "brojIndeksa": "2024/0391",
+      "fakultet": "FTN",
+      "sobaId": 14,
+      "brojSobe": "14"
+    },
+    {
+      "id": 33,
+      "imePrezime": "David Živković",
+      "brojIndeksa": "2025/0882",
+      "fakultet": "Agronomski",
+      "sobaId": 14,
+      "brojSobe": "14"
+    },
+    {
+      "id": 34,
+      "imePrezime": "Bojan Đorđević",
+      "brojIndeksa": "2025/0769",
+      "fakultet": "Agronomski",
+      "sobaId": 15,
+      "brojSobe": "15"
+    },
+    {
+      "id": 35,
+      "imePrezime": "Miroslav Knežević",
+      "brojIndeksa": "2021/0301",
+      "fakultet": "Agronomski",
+      "sobaId": 15,
+      "brojSobe": "15"
+    },
+    {
+      "id": 36,
+      "imePrezime": "Uroš Lazarević",
+      "brojIndeksa": "2021/0977",
+      "fakultet": "FTN",
+      "sobaId": 16,
+      "brojSobe": "16"
+    },
+    {
+      "id": 37,
+      "imePrezime": "Sava Todorović",
+      "brojIndeksa": "2025/0935",
+      "fakultet": "Agronomski",
+      "sobaId": 16,
+      "brojSobe": "16"
+    },
+    {
+      "id": 38,
+      "imePrezime": "Vladimir Simić",
+      "brojIndeksa": "2025/0624",
+      "fakultet": "FTN",
+      "sobaId": 17,
+      "brojSobe": "17"
+    },
+    {
+      "id": 39,
+      "imePrezime": "Filip Babić",
+      "brojIndeksa": "2022/0553",
+      "fakultet": "Agronomski",
+      "sobaId": 17,
+      "brojSobe": "17"
+    },
+    {
+      "id": 40,
+      "imePrezime": "Dragan Savić",
+      "brojIndeksa": "2024/0020",
+      "fakultet": "FTN",
+      "sobaId": 19,
+      "brojSobe": "19"
+    },
+    {
+      "id": 41,
+      "imePrezime": "Veljko Simić",
+      "brojIndeksa": "2022/0060",
+      "fakultet": "Agronomski",
+      "sobaId": 20,
+      "brojSobe": "20"
+    },
+    {
+      "id": 42,
+      "imePrezime": "Dejan Nikolić",
+      "brojIndeksa": "2021/0750",
+      "fakultet": "Agronomski",
+      "sobaId": 28,
+      "brojSobe": "28"
+    },
+    {
+      "id": 43,
+      "imePrezime": "Luka Tomić",
+      "brojIndeksa": "2022/0132",
+      "fakultet": "FTN",
+      "sobaId": 28,
+      "brojSobe": "28"
+    },
+    {
+      "id": 44,
+      "imePrezime": "Boris Stanković",
+      "brojIndeksa": "2023/0541",
+      "fakultet": "FTN",
+      "sobaId": 29,
+      "brojSobe": "29"
+    },
+    {
+      "id": 45,
+      "imePrezime": "Matija Tomić",
+      "brojIndeksa": "2022/0731",
+      "fakultet": "FTN",
+      "sobaId": 29,
+      "brojSobe": "29"
+    },
+    {
+      "id": 46,
+      "imePrezime": "Dimitrije Babić",
+      "brojIndeksa": "2024/0922",
+      "fakultet": "FTN",
+      "sobaId": 30,
+      "brojSobe": "30"
+    },
+    {
+      "id": 47,
+      "imePrezime": "Nemanja Vasić",
+      "brojIndeksa": "2022/0066",
+      "fakultet": "Agronomski",
+      "sobaId": 30,
+      "brojSobe": "30"
+    },
+    {
+      "id": 48,
+      "imePrezime": "Jovan Blagojević",
+      "brojIndeksa": "2025/0236",
+      "fakultet": "FTN",
+      "sobaId": 41,
+      "brojSobe": "41"
+    },
+    {
+      "id": 49,
+      "imePrezime": "Marko Milić",
+      "brojIndeksa": "2021/0235",
+      "fakultet": "FTN",
+      "sobaId": 42,
+      "brojSobe": "42"
+    },
+    {
+      "id": 50,
+      "imePrezime": "Petar Knežević",
+      "brojIndeksa": "2021/0527",
+      "fakultet": "FTN",
+      "sobaId": 43,
+      "brojSobe": "43"
+    },
+    {
+      "id": 51,
+      "imePrezime": "Ana Anić",
+      "brojIndeksa": "2022/0456",
+      "fakultet": "Agronomski",
+      "sobaId": 18,
+      "brojSobe": "18"
+    },
+    {
+      "id": 52,
+      "imePrezime": "Milica Milić",
+      "brojIndeksa": "2022/0654",
+      "fakultet": "Agronomski",
+      "sobaId": 18,
+      "brojSobe": "18"
+    },
+    {
+      "id": 53,
+      "imePrezime": "Nina Kostić",
+      "brojIndeksa": "2022/0741",
+      "fakultet": "Agronomski",
+      "sobaId": 21,
+      "brojSobe": "21"
+    },
+    {
+      "id": 54,
+      "imePrezime": "Nevena Božić",
+      "brojIndeksa": "2024/0195",
+      "fakultet": "Agronomski",
+      "sobaId": 22,
+      "brojSobe": "22"
+    },
+    {
+      "id": 55,
+      "imePrezime": "Teodora Filipović",
+      "brojIndeksa": "2023/0434",
+      "fakultet": "FTN",
+      "sobaId": 23,
+      "brojSobe": "23"
+    },
+    {
+      "id": 56,
+      "imePrezime": "Dragana Petrović",
+      "brojIndeksa": "2021/0063",
+      "fakultet": "Agronomski",
+      "sobaId": 23,
+      "brojSobe": "23"
+    },
+    {
+      "id": 57,
+      "imePrezime": "Tara Stojanović",
+      "brojIndeksa": "2022/0197",
+      "fakultet": "Agronomski",
+      "sobaId": 23,
+      "brojSobe": "23"
+    },
+    {
+      "id": 58,
+      "imePrezime": "Snežana Stevanović",
+      "brojIndeksa": "2022/0433",
+      "fakultet": "FTN",
+      "sobaId": 24,
+      "brojSobe": "24"
+    },
+    {
+      "id": 59,
+      "imePrezime": "Nina Lazarević",
+      "brojIndeksa": "2022/0896",
+      "fakultet": "Agronomski",
+      "sobaId": 24,
+      "brojSobe": "24"
+    },
+    {
+      "id": 60,
+      "imePrezime": "Sanja Marinković",
+      "brojIndeksa": "2021/0052",
+      "fakultet": "FTN",
+      "sobaId": 24,
+      "brojSobe": "24"
+    },
+    {
+      "id": 61,
+      "imePrezime": "Sara Vasić",
+      "brojIndeksa": "2022/0417",
+      "fakultet": "FTN",
+      "sobaId": 25,
+      "brojSobe": "25"
+    },
+    {
+      "id": 62,
+      "imePrezime": "Bojana Ristić",
+      "brojIndeksa": "2024/0925",
+      "fakultet": "FTN",
+      "sobaId": 25,
+      "brojSobe": "25"
+    },
+    {
+      "id": 63,
+      "imePrezime": "Anđela Radovanović",
+      "brojIndeksa": "2021/0400",
+      "fakultet": "FTN",
+      "sobaId": 25,
+      "brojSobe": "25"
+    },
+    {
+      "id": 64,
+      "imePrezime": "Dragana Lukić",
+      "brojIndeksa": "2024/0714",
+      "fakultet": "Agronomski",
+      "sobaId": 26,
+      "brojSobe": "26"
+    },
+    {
+      "id": 65,
+      "imePrezime": "Dunja Popović",
+      "brojIndeksa": "2023/0223",
+      "fakultet": "Agronomski",
+      "sobaId": 26,
+      "brojSobe": "26"
+    },
+    {
+      "id": 66,
+      "imePrezime": "Zorica Tomić",
+      "brojIndeksa": "2021/0766",
+      "fakultet": "Agronomski",
+      "sobaId": 26,
+      "brojSobe": "26"
+    },
+    {
+      "id": 67,
+      "imePrezime": "Marija Petrović",
+      "brojIndeksa": "2025/0489",
+      "fakultet": "FTN",
+      "sobaId": 27,
+      "brojSobe": "27"
+    },
+    {
+      "id": 68,
+      "imePrezime": "Marija Vuković",
+      "brojIndeksa": "2021/0872",
+      "fakultet": "Agronomski",
+      "sobaId": 27,
+      "brojSobe": "27"
+    },
+    {
+      "id": 69,
+      "imePrezime": "Katarina Cvetković",
+      "brojIndeksa": "2021/0692",
+      "fakultet": "FTN",
+      "sobaId": 27,
+      "brojSobe": "27"
+    },
+    {
+      "id": 70,
+      "imePrezime": "Helena Đorđević",
+      "brojIndeksa": "2025/0253",
+      "fakultet": "FTN",
+      "sobaId": 31,
+      "brojSobe": "31"
+    },
+    {
+      "id": 71,
+      "imePrezime": "Ljiljana Nikolić",
+      "brojIndeksa": "2024/0674",
+      "fakultet": "FTN",
+      "sobaId": 31,
+      "brojSobe": "31"
+    },
+    {
+      "id": 72,
+      "imePrezime": "Kristina Ristić",
+      "brojIndeksa": "2023/0245",
+      "fakultet": "Agronomski",
+      "sobaId": 32,
+      "brojSobe": "32"
+    },
+    {
+      "id": 73,
+      "imePrezime": "Helena Ilić",
+      "brojIndeksa": "2023/0469",
+      "fakultet": "Agronomski",
+      "sobaId": 32,
+      "brojSobe": "32"
+    },
+    {
+      "id": 74,
+      "imePrezime": "Katarina Marković",
+      "brojIndeksa": "2024/0637",
+      "fakultet": "Agronomski",
+      "sobaId": 33,
+      "brojSobe": "33"
+    },
+    {
+      "id": 75,
+      "imePrezime": "Katarina Tomić",
+      "brojIndeksa": "2022/0519",
+      "fakultet": "FTN",
+      "sobaId": 33,
+      "brojSobe": "33"
+    },
+    {
+      "id": 76,
+      "imePrezime": "Sofija Gajić",
+      "brojIndeksa": "2021/0901",
+      "fakultet": "FTN",
+      "sobaId": 34,
+      "brojSobe": "34"
+    },
+    {
+      "id": 77,
+      "imePrezime": "Iva Lukić",
+      "brojIndeksa": "2022/0449",
+      "fakultet": "Agronomski",
+      "sobaId": 34,
+      "brojSobe": "34"
+    },
+    {
+      "id": 78,
+      "imePrezime": "Ljiljana Milovanović",
+      "brojIndeksa": "2021/0684",
+      "fakultet": "FTN",
+      "sobaId": 35,
+      "brojSobe": "35"
+    },
+    {
+      "id": 79,
+      "imePrezime": "Teodora Ilić",
+      "brojIndeksa": "2023/0119",
+      "fakultet": "Agronomski",
+      "sobaId": 35,
+      "brojSobe": "35"
+    },
+    {
+      "id": 80,
+      "imePrezime": "Nataša Pavlović",
+      "brojIndeksa": "2023/0289",
+      "fakultet": "Agronomski",
+      "sobaId": 36,
+      "brojSobe": "36"
+    },
+    {
+      "id": 81,
+      "imePrezime": "Tara Ristić",
+      "brojIndeksa": "2023/0518",
+      "fakultet": "Agronomski",
+      "sobaId": 36,
+      "brojSobe": "36"
+    },
+    {
+      "id": 82,
+      "imePrezime": "Kristina Petrović",
+      "brojIndeksa": "2021/0650",
+      "fakultet": "FTN",
+      "sobaId": 37,
+      "brojSobe": "37"
+    },
+    {
+      "id": 83,
+      "imePrezime": "Nina Jović",
+      "brojIndeksa": "2021/0342",
+      "fakultet": "Agronomski",
+      "sobaId": 37,
+      "brojSobe": "37"
+    },
+    {
+      "id": 84,
+      "imePrezime": "Kristina Stanković",
+      "brojIndeksa": "2024/0565",
+      "fakultet": "FTN",
+      "sobaId": 38,
+      "brojSobe": "38"
+    },
+    {
+      "id": 85,
+      "imePrezime": "Nataša Marković",
+      "brojIndeksa": "2021/0078",
+      "fakultet": "FTN",
+      "sobaId": 38,
+      "brojSobe": "38"
+    },
+    {
+      "id": 86,
+      "imePrezime": "Snežana Jović",
+      "brojIndeksa": "2023/0597",
+      "fakultet": "Agronomski",
+      "sobaId": 39,
+      "brojSobe": "39"
+    },
+    {
+      "id": 87,
+      "imePrezime": "Maja Ilić",
+      "brojIndeksa": "2021/0316",
+      "fakultet": "Agronomski",
+      "sobaId": 39,
+      "brojSobe": "39"
+    },
+    {
+      "id": 88,
+      "imePrezime": "Jelena Gajić",
+      "brojIndeksa": "2022/0699",
+      "fakultet": "Agronomski",
+      "sobaId": 40,
+      "brojSobe": "40"
+    },
+    {
+      "id": 89,
+      "imePrezime": "Teodora Gajić",
+      "brojIndeksa": "2025/0906",
+      "fakultet": "Agronomski",
+      "sobaId": 40,
+      "brojSobe": "40"
+    },
+    {
+      "id": 90,
+      "imePrezime": "Ljiljana Pavlović",
+      "brojIndeksa": "2022/0886",
+      "fakultet": "FTN",
+      "sobaId": 44,
+      "brojSobe": "44"
+    }
   ],
   "kvarovi": [
-    {"id":1,"sobaId":1,"brojSobe":"101","opis":"Curi slavina u kupatilu","datumPrijave":"29.03.2023","status":"Otvoren"},
-    {"id":2,"sobaId":2,"brojSobe":"102","opis":"Pregoreo osigurač","datumPrijave":"02.04.2023","status":"Otvoren"},
-    {"id":3,"sobaId":4,"brojSobe":"201","opis":"Polomljena brava na ormaru","datumPrijave":"10.03.2023","status":"Rešen"}
+    {
+      "id": 1,
+      "sobaId": 12,
+      "brojSobe": "12",
+      "opis": "Curi slavina u kupatilu",
+      "datumPrijave": "12.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 2,
+      "sobaId": 27,
+      "brojSobe": "27",
+      "opis": "Pregoreo osigurač",
+      "datumPrijave": "14.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 3,
+      "sobaId": 2,
+      "brojSobe": "2",
+      "opis": "Ne radi radijator",
+      "datumPrijave": "15.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 4,
+      "sobaId": 44,
+      "brojSobe": "44",
+      "opis": "Polomljena roletna na prozoru",
+      "datumPrijave": "18.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 5,
+      "sobaId": 22,
+      "brojSobe": "22",
+      "opis": "Pokvarena brava na ulaznim vratima",
+      "datumPrijave": "20.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 6,
+      "sobaId": 43,
+      "brojSobe": "43",
+      "opis": "Slabo otiče voda u tuš kabini",
+      "datumPrijave": "21.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 7,
+      "sobaId": 16,
+      "brojSobe": "16",
+      "opis": "Ne radi stona lampa / utičnica pored kreveta",
+      "datumPrijave": "23.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 8,
+      "sobaId": 18,
+      "brojSobe": "18",
+      "opis": "Klimava stolica i oštećen radni sto",
+      "datumPrijave": "25.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 9,
+      "sobaId": 11,
+      "brojSobe": "11",
+      "opis": "Ne radi vodokotlić u toaletu",
+      "datumPrijave": "26.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 10,
+      "sobaId": 7,
+      "brojSobe": "7",
+      "opis": "Otpala ručka na prozoru",
+      "datumPrijave": "27.11.2026",
+      "status": "Otvoren"
+    },
+    {
+      "id": 11,
+      "sobaId": 4,
+      "brojSobe": "4",
+      "opis": "Polomljena brava na ormaru",
+      "datumPrijave": "02.11.2026",
+      "status": "Rešen"
+    }
   ]
 }
